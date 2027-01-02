@@ -1,0 +1,7 @@
+# The default gitleaks rules, minus one known false positive.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Names of stored settings, not secrets"
+regexes = ['''^billing_consent\.v1$''']
